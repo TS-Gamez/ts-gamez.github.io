@@ -13,9 +13,9 @@ const GAMES=[
 {title:"Crunch Time",tag:"Comedy · Simulation",platform:"Meta Quest",genre:["VR","Comedy","Simulator"],
  desc:"The Unlicensed Chiropractor! Crack backs, pop necks and twist limbs for your live-stream audience – just try not to break anyone along the way.",
  link:"https://www.meta.com/experiences/crunch-time/1176599068873081/",dir:"crunch",n:7},
-{title:"Fix It Or Fry It",tag:"Party · Repair · Chaos",platform:"Meta Quest",genre:["VR","Party","Repair"],
- desc:"Gadgets are sparking and the crowd is panicking! Grab your tools and repair everything before it goes up in flames.",
- link:"",shots:["img/fixit.jpg","img/fixit2.jpg"]}
+{title:"Fix It or Fry It",tag:"Simulation · Comedy · Repair",platform:"Meta Quest",genre:["VR","Simulation","Comedy","Cozy"],
+ desc:"Fix gadgets. Haggle hard. Try not to set the street on fire. Run a tiny repair cart on a busy night street – crack open phones, radios and laptops with your own hands, find the fault and haggle the price. Get it wrong and things spark, smoke and burst into flames!",
+ link:"",dir:"fixit",n:10}
 ];
 GAMES.forEach(g=>{if(!g.shots)g.shots=Array.from({length:g.n},(_,i)=>`img/${g.dir}/${i+1}.jpg`)});
 

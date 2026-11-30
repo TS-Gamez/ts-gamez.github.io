@@ -117,3 +117,4 @@ footer a{color:var(--mute);margin:0 10px}footer a:hover{color:#fff}
 .lb img{max-width:92vw;max-height:86vh;border-radius:14px;box-shadow:0 0 80px rgba(124,92,255,.35)}
 .lb button{position:absolute;background:rgba(255,255,255,.08);border:1px solid var(--line);color:#fff;font-size:2rem;width:56px;height:56px;border-radius:50%;cursor:pointer;transition:.2s}
 .lb button:hover{background:var(--accent)}.lb .x{top:20px;right:20px;font-size:1.3rem}.lb .pv{left:20px}.lb .nx{right:20px}
+.media,.info{min-width:0}
